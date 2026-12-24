@@ -1,25 +1,21 @@
-# Hassan Raza
+<picture><source media="(max-width: 700px)" srcset="art/latent-small.png"><img width="100%" alt="Hassan Raza, PhD researcher at the University of Aberdeen. Artificial intelligence, machine learning, LLMs and JEPA." src="art/latent.png"></picture>
 
-PhD researcher in Computing Science at the University of Aberdeen, working on machine learning, representation learning and explainability.
+**Can a model predict what’s missing without reconstructing every pixel?** I study how neural networks learn representations from context. My work spans joint-embedding predictive architectures (JEPA) and the attention mechanisms behind large language models (LLMs).
 
-## Courses and code
+## Selected experiments
 
-| Repository | What you can study |
-| --- | --- |
-| [Machine Learning](https://github.com/HRtech-lab/MachineLearning) | 105 notebook-based examples covering supervised and unsupervised learning, diffusion, reinforcement learning, game theory and explainability. |
-| [Representation Learning](https://github.com/HRtech-lab/Representation-Learning) | 11 self-supervised learning labs, including image and video JEPA variants, SimCLR, DINO and masked autoencoding. |
-| [Transformers](https://github.com/HRtech-lab/Transformers) | 15 experiments on token representations, attention, transformer architectures and mixtures of experts. |
-| [Computer Vision](https://github.com/HRtech-lab/Computer-Vision) | Eight image and video labs on edges, classification, segmentation, tracking and optical flow. |
-| [Weight Space Programming](https://github.com/HRtech-lab/Weight-Space-Programming) | 13 labs on constructing, generating, editing, aligning and merging model parameters. |
-| [Programming Languages](https://github.com/HRtech-lab/Programming-Languages) | 72 lessons across Python, Rust, R, C, C++, MATLAB, JavaScript, Go and SQL, with native programs and checked outputs. |
-| [Cybersecurity](https://github.com/HRtech-lab/Cybersecurity) | Ten defensive computing labs on integrity, authentication, access reviews, monitoring and recovery. |
+<a href="https://github.com/HRtech-lab/Representation-Learning"><picture><source media="(max-width: 700px)" srcset="art/context-small.png"><img width="100%" alt="Representation learning | I-JEPA, V-JEPA and SimCLR" src="art/context.png"></picture></a>
 
-## Computational science and tools
+In the [I-JEPA lab](https://github.com/HRtech-lab/Representation-Learning/tree/main/02%20I-JEPA), hide two regions of a handwritten digit and predict their embeddings from the visible patches. The [V-JEPA lab](https://github.com/HRtech-lab/Representation-Learning/tree/main/03%20V-JEPA) asks the model to predict hidden segments of a moving disc’s trajectory in embedding space.
 
-| Repository | What it contains |
-| --- | --- |
-| [Computational Biology](https://github.com/HRtech-lab/Computational-Biology) | 20 computational genomics and 15 computational proteomics lessons. |
-| [Haplotype](https://github.com/HRtech-lab/Haplotype) | Read-backed phasing of diploid variants, with a worked example showing which markers can be linked. |
-| [Robotics](https://github.com/HRtech-lab/Robotics) | Twelve CPU simulation labs and eight RoboMaster hardware examples. |
-| [Linux and macOS Commands](https://github.com/HRtech-lab/Linux-and-macOS-Commands) | Platform-specific command references, a local command inventory and eight portable shell labs. |
-| [Fun with Python](https://github.com/HRtech-lab/Fun_with_Python) | Early Python exercises and a turtle graphics drawing. |
+<a href="https://github.com/HRtech-lab/Transformers"><picture><source media="(max-width: 700px)" srcset="art/attention-small.png"><img width="100%" alt="Transformers | Attention, decoding and expert routing" src="art/attention.png"></picture></a>
+
+Trace what a token attends to in [causal attention](https://github.com/HRtech-lab/Transformers/tree/main/Attention), then follow it through a [mixture of experts](https://github.com/HRtech-lab/Transformers/tree/main/Mixture%20of%20Experts) to see which experts process it.
+
+## More hands-on work
+
+**[Weight space programming](https://github.com/HRtech-lab/Weight-Space-Programming)** · Build XOR with two ReLU units, align neurons and merge checkpoints.
+
+**[Machine learning](https://github.com/HRtech-lab/MachineLearning)** · Explore 105 worked examples with executed notebooks, figures and evaluation metrics.
+
+**[Computer vision](https://github.com/HRtech-lab/Computer-Vision)** · Follow an object across video frames with tracking and optical flow.
