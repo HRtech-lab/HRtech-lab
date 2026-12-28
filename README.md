@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 700px)" srcset="art/spectrum-small.png"><img width="100%" alt="Hassan Raza, PhD researcher at the University of Aberdeen. Artificial intelligence, machine learning, JEPA and explainable AI." src="art/spectrum.png"></picture>
+<picture><source media="(max-width: 700px)" srcset="art/spectrum-small.png"><img width="100%" alt="Hassan Raza, PhD researcher at the University of Aberdeen. Artificial intelligence, machine learning, Joint Embedding Predictive Architecture (JEPA) and explainable AI." src="art/spectrum.png"></picture>
 
 ## Research interests
 
